@@ -1,0 +1,24 @@
+# Env files with secrets
+.env
+
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+
+# Go binary
+copilot-billing-proxy/server
+
+# Backup firmware (large binary)
+*.bin
+
+# OS
+.DS_Store
+*.swp
+
+# SVG design drafts
+ui_designs.svg
+ui_cyberpunk_refined.svg
+
+# Local notes
+AGENTS.md
+board_analysis.md
